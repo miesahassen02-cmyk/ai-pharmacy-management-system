@@ -16,6 +16,7 @@ out/
 .env.test.local
 .env.production.local
 backend/.env
+frontend/.env
 frontend/.env.local
 
 # Logs
@@ -43,3 +44,4 @@ next-env.d.ts
 .DS_Store
 Thumbs.db
 Desktop.ini
+.neon

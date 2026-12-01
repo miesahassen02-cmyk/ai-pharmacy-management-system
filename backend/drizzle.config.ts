@@ -6,7 +6,9 @@ export default defineConfig({
   out: "./src/db/migrations",
   dialect: "postgresql",
   dbCredentials: {
+    // Use direct (unpooled) connection for Drizzle schema migrations per Neon best practices
     url:
+      process.env.DATABASE_URL_UNPOOLED ??
       process.env.DATABASE_URL ??
       "postgresql://postgres:postgres@localhost:5432/pharmacy_db",
   },

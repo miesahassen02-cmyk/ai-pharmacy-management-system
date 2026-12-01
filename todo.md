@@ -43,9 +43,9 @@ This document outlines the complete execution roadmap for building the **AI-Assi
 - [x] **2.3 Relational Schema & Aggregation**
   - [x] Define table relationships in `backend/src/db/schema/relations.ts`.
   - [x] Export all schemas and relations through `backend/src/db/schema/index.ts`.
-- [ ] **2.4 Migrations & Database Seeding**
+- [x] **2.4 Migrations & Database Seeding**
   - [x] Generate initial database migrations via Drizzle Kit.
-  - [ ] Run migrations against local/cloud PostgreSQL *(pending `DATABASE_URL` in `backend/.env` — run `npm run db:migrate && npm run db:seed`)*.
+  - [x] Run migrations against local/cloud PostgreSQL *(applied and seeded on Neon Lakebase Postgres)*.
   - [x] Create `backend/src/db/seed.ts` to insert initial roles, system administrator, medicine categories, sample medicines, and test batches.
 
 ---
